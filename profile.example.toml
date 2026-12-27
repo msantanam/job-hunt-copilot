@@ -1,0 +1,35 @@
+# Copy to profile.toml and make it yours. Everything the copilot writes comes from here.
+[candidate]
+name = "Alex Rivera"
+location = "Lima, Peru"
+timezone = "UTC-5"
+years_experience = 5
+languages = ["Spanish", "English"]
+summary = "Operations and automation builder for SaaS and agency teams."
+salary_floor_usd_month = 2000
+salary_ask_usd_month = 2800
+
+# Facts the cover letter may use. Nothing outside this list gets claimed.
+facts = [
+  "Built a CRM-to-onboarding automation (HubSpot, Zapier, ClickUp, Slack) that cut onboarding from 1-2 hours to under 5 minutes per client.",
+  "Managed 8 concurrent AI chatbot implementations for enterprise clients.",
+  "Delivered 20+ ClickUp workspace builds for startups and agencies.",
+]
+
+[targets]
+# Title keywords, best first. A match on the first group scores highest.
+titles = [
+  ["automation", "ai automation", "workflow"],
+  ["operations manager", "ops manager", "business operations", "revops", "revenue operations"],
+  ["project manager", "program manager", "implementation"],
+]
+tools = ["n8n", "make", "zapier", "clickup", "hubspot", "jira", "asana", "monday", "claude", "openai", "python", "sql"]
+bonus_domains = ["saas", "agency", "ai", "ecommerce", "fintech"]
+
+[filters]
+# Any hit here is an automatic skip.
+blocked_title_words = ["director", "vp", "vice president", "head of", "sales", "account executive", "software engineer"]
+max_years_required = 7
+remote_only = true
+# Regions you can legally work from. "worldwide" and "anywhere" always pass.
+eligible_regions = ["latam", "latin america", "americas", "south america", "peru", "worldwide", "anywhere"]

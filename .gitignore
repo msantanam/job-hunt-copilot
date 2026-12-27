@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+profile.toml
+applications.csv
+.pytest_cache/

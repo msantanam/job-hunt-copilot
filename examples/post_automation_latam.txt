@@ -1,0 +1,14 @@
+AI Automation Specialist at Brightloop
+Remote (LATAM) | Full-time | $3,000 - $4,200 USD per month
+
+Brightloop is a SaaS company helping ecommerce agencies run reporting and client onboarding on autopilot.
+
+What you'll do
+- Design and ship automations in n8n and Make that connect HubSpot, ClickUp and Slack
+- Build AI-assisted workflows with the Claude and OpenAI APIs (summaries, triage, drafting)
+- Document every workflow so non-technical teammates can run it
+
+What we're looking for
+- 3+ years building automations or internal tools that people actually used
+- Comfortable talking to clients and turning messy processes into clear systems
+- Spanish is a plus; most of our customers are in Latin America
